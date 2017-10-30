@@ -1,3 +1,6 @@
+Link to Google Doc with better formatting: https://docs.google.com/a/uw.edu/document/d/1ZyIDr4WAawAHSgOv4puZfiu8eK4Eut7ciwooOyqwpWg/edit?usp=sharing
+
+
 The documentation for the dataset: https://fragilefamilies.princeton.edu/sites/fragilefamilies/files/ff_public_guide_0to5.pdf
 https://fragilefamilies.princeton.edu/documentation 
 Step 1: Identify uncertainties from 2 questions
