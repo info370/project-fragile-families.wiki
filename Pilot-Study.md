@@ -31,16 +31,17 @@ For that assumption, identify a small scale experiment you can do to gain some i
 Pilot study 1:
 Question one and two ask what factors could impact child well being.  Question five asks whether well being could be measured.  For this pilot study, we would want to identify defining characteristics (4-5) for children that we believe may impact well being (Parent make-up, church attendance, number of siblings, etc).  We would measure children's health (physical health, mental health, cognitive ability) at each stage in the study and so a timeline comparing different parenting behaviors and child upbringings.
 Characteristic: 
--Number of siblings as a factor
--younger/older sibling
--Church attendance as a factor
--married/divorced parents
--Whether the family received an governmental aid (food stamps)
--How many nights a week father spends with mother
--How long does it take for the parent to get to the child’s home(divorced parents)
--How well the child performs in school
--How well the child performs on WAIS-R (tests for cognitive ability)
--Measures in child mental health, cognitive health, and physical health
+Number of siblings as a factor
+younger/older sibling
+Church attendance as a factor
+married/divorced parents
+Whether the family received an governmental aid (food stamps)
+How many nights a week father spends with mother
+How long does it take for the parent to get to the child’s home(divorced parents)
+How well the child performs in school
+How well the child performs on WAIS-R (tests for cognitive ability)
+Measures in child mental health, cognitive health, and physical health
+
 
 
 
