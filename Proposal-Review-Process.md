@@ -79,6 +79,7 @@ The technical description seems a bit vague. Of course you're going to be utiliz
 Get looking at the data now! It may turn out to be difficult to visualize or draw conclusions from, because the questionnaires use multiple choice / likert scale options for the responses. Figuring out how to apply a model to that kind of information may be confusing due to its qualitative-ish nature. I'm sure there's something to draw from it, though. Maybe look for any reports that have already been published based on this data and take inspiration from how they did things. Good luck!
 
 
+  
 
 _The dataset we are working with is enormous, and we will need to budget our time wisely and get looking through those codebooks done quickly. Figuring out how to quantify qualitative data is a hard task and will require time, so it is recommended that we find the information we need as soon as possible so we can try different approaches to analyzing it. Our proposal’s technical description is vague, and does not mention a particular “artifact” that will be created._
 
@@ -87,6 +88,7 @@ _The dataset we are working with is enormous, and we will need to budget our tim
 Really interesting proposal! It would be great to dive deeper into what variables you're measuring to measure academic performance and parental behavior. Is it just grades? What about years one three and five?
 It would be great to see what a codebook looks like and samples of what it contains. Also, it might be a really big jump to decide that you'll use scatterplots to present the data before you even begin the project.
 
+  
 
 
 _We need to be more specific on the variables we are measuring, and mention at what milestones this information is available at. Links to the codebooks/ questionnaires may help the reader get a better idea of where we got this information. Being set on scatter plots may be too specific and we should mention we are open to creating a variety of visualizations, depending on the data we choose to use._
@@ -96,7 +98,8 @@ I think this is a super fascinating dataset to be examining. I also think there 
 I’m also a little concerned with some of the conflation between academic performance and success in life / learning. I think one could make an ethical argument that categorizing success within a narrow and predefined framework is somewhat unrealistic and perhaps not the best way to offer advice to parents. Your project may benefit from a section that explains why school performance is important and also the potential limitations of school performance as a metric for success.
 Looking at your technical description I’d like to see more information about the attributes of the data. What are the categories that fall within both parenting behavior and child performance?
 Also I am curious as to why you’ve decided scatterplots are the chosen method of communicating your findings? I think you should be open to other forms of visualization. Good luck!
- 
+   
+
 
 
 _Our question does not seem novel and is still quite broad. We need to look at prior publications of this dataset to see if our question has already been answered and to what degree. We should be asking specific questions about family behavior and school performance that have yet to be looked into. Relating academic performance to success in life is an ethical argument that some parents may be hesitant to buy in to, we should have a more specific and realistic justification for our research. The technical description is too broad, and we should be specific in the variables we are measuring in how they relate to parent behavior and academic performance. We should also be open to other forms of visualizations other than scatterplots._
@@ -108,6 +111,7 @@ There are a lot of subjective definitions. What is considered good or bad? How w
 How will you measure performance? What is determined a good performance? Do policies beyond families influence a child's performance (rigorous programs in wealthy areas, defunds in extracurricular activities, higher paid teachers versus low paid teachers, etc)
 How will you be able to model qualitative data? How can you transform qualitative data to a quantitative?
 Interesting topic. There will be a lot of data wrangling and data gathering in order to fully capture the scope of your questions. The questions are pretty broad, so narrowing it down will help narrow the scope in order to answer the question. Would be careful with subjective definitions or questions.
+  
 
 
 
@@ -121,6 +125,7 @@ Would there be a response bias or something similar for issues that the parents 
 We are confused as to what you specific question you are asking with your data set.
 We're also confused if the 15 year data isn't being used, is it just the 9 year data. This seems like a large gap and covers the start of puberty which is critical in a child's development.
 
+  
 
 
 _We should be including what types of questions are included in these questionnaires and analyze what kind of biases can arise with different types of questions. The question we are asking is not apparent and should be revised to be more clear. We also need to explain why we are not using the 15 year data._
@@ -129,14 +134,16 @@ _We should be including what types of questions are included in these questionna
 ## Team Awesome
 I like your topic and how its directed to making a social improvement. However, the one thing in my mind reading your project proposal is that while the data you receive could give some insight into why the students' grades are the way they are, there are also other factors that could potentially be involved in their grades that would not be recorded, such as mental capacity or social activities with friends.
 
+  
 
 
 _There may be other factors that affect academic performance and we should be careful not to mistake correlation for causation. Exploring these other factors that are outside of our initial analysis will help us make better sense of our conclusions._
 
+  
 
 ## ES3
 What is your definition of good and bad behavior? How are you grouping responses together for fill-in the blank?
 
-
+  
 
 _We need to clearly define good vs bad behavior, it is too subjective and our current proposal doesn’t explain how we are going to address that. Fill in the blank responses are going to be tough to quantify and analyze._
