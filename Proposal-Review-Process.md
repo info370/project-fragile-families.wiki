@@ -1,33 +1,33 @@
 # TL;DR for Peer Review
 ## Common Themes of Feedback and Justifications:
-* Our research question is too broad and needs to be restated more clearly
+*** Our research question is too broad and needs to be restated more clearly**
 * * We are changing our research question.  “What activities can parents do with their children to improve math performance (or cognitive development) from a young age?” 
 * * Justification: We are doing this because our initial questions was too broad.
 * * * This new question has a specific outcome and is geared towards a specific audience.
-* Quantifying qualitative data is a challenge that can lead to a subjective report
+*** Quantifying qualitative data is a challenge that can lead to a subjective report**
 * * We can change this to a binary approach, applied to a grading scale (quantitative)
 * * *Whether they do an activity => we will experiment with bar charts, scatter plots, timelines, etc.; emphasis on bar charts
 * * Justification: We are changing to a binary approach because it is a more credible way of analyzing the data.
-* We need to be clear on how we are defining good behavior vs bad behavior and what good academic performance looks like and why our approach is credible
+*** We need to be clear on how we are defining good behavior vs bad behavior and what good academic performance looks like and why our approach is credible**
 * * We are changing the research question, no longer have an issue here.
 * * Justification: because our research question is changing we will ignore this feedback.
-* Relating academic success to success in life is an ethical issue and is not a proper justification for why we are doing this research
+*** Relating academic success to success in life is an ethical issue and is not a proper justification for why we are doing this research**
 * * We are changing the context of our justification.  Past research shows how cognitive development leads to better math performance.  Past research shows better math performance leads to wider opportunities in STEM related fields.  Our study looks to find what parent-child activities improve child cognitive development and math performance.
 * * Justification: Relating grades to success in life is an unfair assessment, but giving parents ways to give their child a wider range of opportunities is a positive impact we are trying to make.
-* The dataset is huge and we need to start finding what data we are going to use quickly
+*** The dataset is huge and we need to start finding what data we are going to use quickly**
 * * Past research on the same dataset has revealed where this data will be located.  We are using a little bit more data on the activities parents and children can do together, as well as academic performance.  We have the codebooks, let’s read through them.
 * * Justification: We’ve got a lot of data, we need to be proactive if we want to complete this project in 5 weeks.
-* Our technical description is vague and does mention a specific artifact
+*** Our technical description is vague and does mention a specific artifact**
 * * We will have a flyer that we will hand out to secondary stakeholders (those who can deliver the flyers to our primary stakeholders) => YMCA, elementary schools, etc
 * * * We will use Greg’s wallet to fund the flyers.
 * * Justification: We are doing this to help give parents direct access to our findings and recommendations. Our findings are much more helpful in helping parents to make decisions if they can read our results.  
-* We should be open to trying a variety of visualizations
+*** We should be open to trying a variety of visualizations**
 * * We are going to explore graphs as we go forward
 * * Justification: We do not want to have to be limited by one form of visualization and will experiment with as many models as we can to accurately depict the data.
-* We need to be more clear on what our dataset is, what variables we are going to analyze and why, and at what milestone is that data available
+*** We need to be more clear on what our dataset is, what variables we are going to analyze and why, and at what milestone is that data available**
 * * We know what we are looking for but we don’t know the reference codes to our questions.  Let’s get this going asap. We will need to be clear in our analysis of what variables we use.
 * * Justification: We have a lot of data and need to be proactive if we want to get the project done in 5 weeks. We may find data we didn’t know was there once going through the codebooks more in depth, so every variable that may end up in our analysis will not be in our initial proposal.
-* We need to be explain the other factors that we will analyze to make sure we are not mistaking causation for correlation
+*** We need to be explain the other factors that we will analyze to make sure we are not mistaking causation for correlation**
 * * We may conduct a reflective study on our findings after conducting our analysis.  We can interview with parents who take our advice down the road.  We have to base our analysis on the data we have available, 
 * * We will theorize possible factors beyond just finding relations in the data.
 * * Justification: This is important if we want our findings to be credible.
@@ -35,35 +35,35 @@
 # TL;DR for Greg's Review
 ## Common Feedback and Justifications
 
-* We need to be more detailed on what the deliverable is and how it can help parents.
+*** We need to be more detailed on what the deliverable is and how it can help parents.**
 * * We will be making a flyer showcasing our findings, targeted towards parents, to be delivered by organizers in schools/YMCA/etc
 * * Justification: Getting this information into the hands of the decision makers is important if we want our results to be publicized. We think flyers is a great first step.
-* Add explanation on why we choose to use this dataset.  What other ones might you use or join with it? What analyses have already been done on it?
+*** Add explanation on why we choose to use this dataset.  What other ones might you use or join with it? What analyses have already been done on it?**
 * * We chose this dataset because it is a comprehensive study conducted over 15 years.  We received assistance from Princeton professors to compile it, and have past research with the same dataset to help inform our problem and decision context. Our project will attempt to expand on some past researches by tying in what exact activities we suggest parents to in order to increase cognitive development (past study shows benefit of cognitive development) as well as math performance (our new twist)
 * * Justification: Giving the reader more information on why we chose this dataset to answer our question will help reinforce our analysis as credible and give the reader opportunity to learn more from past publications.
-* We should connect to prior work relating to our research topic.
+*** We should connect to prior work relating to our research topic.**
 * * We have all the research here.  Grant to make a summary.
 * * Links for articles we will primarily be refering to:
 * * * The Academic Consequences of Early Childhood Problem Behaviors
 * * * https://fragilefamilies.princeton.edu/sites/fragilefamilies/files/researchbrief29.pdf
 * * * http://www.tandfonline.com/doi/abs/10.1080/01443410.2011.62171
 * * Justification: Prior research is an great resource for helping us answer our question and justify our results.
-* We should lead with the paragraph of our decision context “Our decision context lies within influencing or persuading parents’ behaviors in order to improve their child’s school performance. The goal of our analysis is to give parents information on how they can help their children improve academically.” 
+*** We should lead with the paragraph of our decision context “Our decision context lies within influencing or persuading parents’ behaviors in order to improve their child’s school performance. The goal of our analysis is to give parents information on how they can help their children improve academically.” **
 * * Great, we will make it flow too.
 * * Justification: putting the decision context in the beginning of our proposal will help readers better understand our goal and provides a clearer flow of the essay.
-* Our proposed solution needs more research -- the target users(low-income households) may have very limited access to internet, so a website of our findings is not an ideal way for them to access.” Your deliverable should be an artifact that helps your target decision makers make decisions. For example, I suspect it should not be a report for a scientific audience, as many parents will not understand that. Make sure it is targeted to your decision makers first and foremost.”
+*** Our proposed solution needs more research -- the target users(low-income households) may have very limited access to internet, so a website of our findings is not an ideal way for them to access.” Your deliverable should be an artifact that helps your target decision makers make decisions. For example, I suspect it should not be a report for a scientific audience, as many parents will not understand that. Make sure it is targeted to your decision makers first and foremost.”**
 * * Here is where we are going to be fine opting in on flyers.  We can approach organization with our solution, and have them spread the content to as many parents as possible.
 * * Justification: It can be hard to reach all of our target audience with the internet.  That’s why we are going to stick to flyers, and work on getting these flyers into the hand of people who have a better, more direct contact with our audience.  Teachers, organizations (YMCA, schools, etc), maybe even Jason Yip, he does child related research.
-* What affects parents' behavior currently? How will your recommendations be different from existing ones?  What are existing recommendations here, and how are we building off of them?
+*** What affects parents' behavior currently? How will your recommendations be different from existing ones?  What are existing recommendations here, and how are we building off of them?**
 * * Existing recommendations don’t exist is a consumable format, yet require you to draw conclusions from past research yourself.  We are taking the conclusions we can draw from these researches and asking what can be done make use of these past findings.  For example, one research showed the positive correlation between cognitive development and performance in school.  Our job is to find what kinds of activities help with cognitive development (or more directly, math performance).
 * * Justification:  We must reject part of this feedback, for we have changed decision context.  However, question two and three still hold value.  We are pulling from past research to address a similar problem, with a new approach for a new audience.  This is building on past research and providing new value.
-* Add a milestone to actually talk to some parents and try the artifact out with real parents before finishing it so we can respond to feedback.
+*** Add a milestone to actually talk to some parents and try the artifact out with real parents before finishing it so we can respond to feedback.**
 * * I have access to two school teachers in my hometown.  I actually have the opportunity to talk to over thanksgiving break.  I am friends with two preschool teachers in seattle.  Another opportunity to interview.
 * * Justification: This is the best way to get in touch with someone who is capable of making the decision to use our results.  We need to reach someone with power to make decision, and starting which teachers who work with children of our audience is a great place to start.
-* Add specific tasks for group members and include deadlines for each steps. “The alternative is to lay out a process you will follow each week to tell whether you are on track or not. You should still estimate the tasks you currently have to get a sense of feasibility. Also include where will the group’s decision be recorded?”
+*** Add specific tasks for group members and include deadlines for each steps. “The alternative is to lay out a process you will follow each week to tell whether you are on track or not. You should still estimate the tasks you currently have to get a sense of feasibility. Also include where will the group’s decision be recorded?”**
 * * We will create a RACI chart, add deadlines
 * * Justification:  This will help us know what tasks are required, who is responsible, and when they need to be done.  It will also be a guideline for how to conduct each tasks (who will assist, who is accountable, etc)
-* Concerns on we may not have particular columns in the dataset to inform our questions. We might be anchoring too much on this one dataset instead of looking more broadly.
+*** Concerns on we may not have particular columns in the dataset to inform our questions. We might be anchoring too much on this one dataset instead of looking more broadly.**
 * * Data pertaining the the questions we have in mind are in the dataset.  The only issue is there may be missing data, which will only likely cut our working sample slightly.  We are not concerned in this area. 
 * * Justification:  Past research using similar data has yielded significant n values.  We are only adding a few new variables, mainly math performance in school.  We will still need to identify where to find these variables in the large dataset, but we know they exist for a large number of respondents.
 
