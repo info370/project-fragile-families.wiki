@@ -49,7 +49,7 @@
 * * * https://fragilefamilies.princeton.edu/sites/fragilefamilies/files/researchbrief29.pdf
 * * * http://www.tandfonline.com/doi/abs/10.1080/01443410.2011.62171
 * * Justification: Prior research is an great resource for helping us answer our question and justify our results.
-* **We should lead with the paragraph of our decision context “Our decision context lies within influencing or persuading parents’ behaviors in order to improve their child’s school performance. The goal of our analysis is to give parents information on how they can help their children improve academically.” **
+* **We should lead with the paragraph of our decision context “Our decision context lies within influencing or persuading parents’ behaviors in order to improve their child’s school performance. The goal of our analysis is to give parents information on how they can help their children improve academically.”**
 * * Great, we will make it flow too.
 * * Justification: putting the decision context in the beginning of our proposal will help readers better understand our goal and provides a clearer flow of the essay.
 * **Our proposed solution needs more research -- the target users(low-income households) may have very limited access to internet, so a website of our findings is not an ideal way for them to access.” Your deliverable should be an artifact that helps your target decision makers make decisions. For example, I suspect it should not be a report for a scientific audience, as many parents will not understand that. Make sure it is targeted to your decision makers first and foremost.”**
