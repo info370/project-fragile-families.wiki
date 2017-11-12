@@ -1,6 +1,7 @@
 # TL;DR for Peer Review
 ## Common Themes of Feedback and Justifications:
-** Our research question is too broad and needs to be restated more clearly*
+
+* ** Our research question is too broad and needs to be restated more clearly**
 * * We are changing our research question.  “What activities can parents do with their children to improve math performance (or cognitive development) from a young age?” 
 * * Justification: We are doing this because our initial questions was too broad.
 * * * This new question has a specific outcome and is geared towards a specific audience.
