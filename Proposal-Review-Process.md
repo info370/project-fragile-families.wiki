@@ -3,7 +3,7 @@
 
 * **Our research question is too broad and needs to be restated more clearly**
 ** We are changing our research question.  “What activities can parents do with their children to improve math performance (or cognitive development) from a young age?” 
-* * Justification: We are doing this because our initial questions was too broad.
+** Justification: We are doing this because our initial questions was too broad.
 * * * This new question has a specific outcome and is geared towards a specific audience.
 * **Quantifying qualitative data is a challenge that can lead to a subjective report**
 * * We can change this to a binary approach, applied to a grading scale (quantitative)
