@@ -33,7 +33,7 @@
 * * We will theorize possible factors beyond just finding relations in the data.
 * * Justification: This is important if we want our findings to be credible.
 
-# TL;DR for Greg's Review
+# TL;DR for Greg and Benji's Review
 ## Common Feedback and Justifications
 
 * **We need to be more detailed on what the deliverable is and how it can help parents.**
