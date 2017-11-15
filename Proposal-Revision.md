@@ -133,13 +133,13 @@ The major challenge for our project is that we do not know how the questionnaire
 
 ### Roles
 |Member|Role |Responsibilities|
-| ------------- | ------------- |
+| ------------- | ------------- | ------------- |
 |Jared Praino|Data Scientist; Public Outreach Director|Accessing data, model data; interpreting data analysis; collect artifact feedback|
 |Yuxing Wu|Data Scientist; Creative Director|Find related research, model data; interpret data analysis; design artifacts|
 |Grant Evans|Data Scientist; Pattern Analyst|Cleaning and filter data; model data; Identify and finding trends or patterns|
 
 ### Risks
-|Risks:|Risks|Mitigation Strategy|
+|Risks|Mitigation Strategy|
 | ------------- | ------------- |
 |Missing data - denoted by negative numbers in the table.|We will exclude entries where data is missing (yields n > 3,000).|
 |Many questions in a single survey are repeated, but answered but a different cohort, despite being the exact same question.|We will reach out to Princeton for clarification, or we will exclude the smaller cohort.|
