@@ -1,4 +1,4 @@
-Section 1: Project Description
+##Section 1: Project Description
 
 Many parents that lead disadvantaged families around the country struggle with their children performing poorly in school1.  Early childhood education is an important factor towards building fundamental skills that develop early in life and lead to wider range of opportunities in the future.  Academic performance is a simple method for measuring the amount and type of useful skills developed by young persons.  In our study, we will predict the impact of various parental activities on child academic performance, and use our findings to inform disadvantaged families about what they can do to help their children succeed in school.
 
@@ -29,3 +29,76 @@ A publication by Elizabeth Karberg and Natasha Cabrera in the Journal of Family 
 Another publication by Kristin Turney and Sara McLanahan, titled The Academic Consequences of Early Childhood Problem Behaviors, reveals how early childhood problem behaviors (i.e. externalizing problems, attention problems) negatively impact school performance4. Relating these behaviors to school performance will help us make sense of our analysis and justify our results, but this study does not analyze activities the parent partakes in and how those might affect the child’s school performance .This study will help provide a potential prior value for a Bayesian model.
 
 We will use this prior research to help make sense of our analysis, however our approach is novel in the way we are attempting to draw ties between parental activities and performance.  Prior publications and academic papers or articles have a difficult time reaching disadvantaged families.  We will be novel in our approach to reaching our target user, by using posters in hospitals, preschools schools, and churches, as well as spreading brochures to parents of newborn children.  These resources will also be available digitally online.  
+
+##Section 2: Technical Description
+The format of our final product will be a digital and physical poster and brochure showcasing a report of our findings. We will use data visualizations to display our reports, hopefully revealing patterns or trends describing the impact certain parental activities have on a child’s performance in school. 
+We have read over the codebook and documentations and have identified the variables in the dataset that we will be analyzing.  We will split these into three categories:  family traits, parent activities, and child performance.
+Features in dataset:
+###Family Characteristics
+*Are the parents married at birth?
+yes/no
+*Will the baby live with the mother?
+yes/no
+*Will the baby live with the father?
+yes/no
+*Are the parents married?
+yes/no?
+*Living together?
+Parent relationship
+steady, on/off, friend, hardly, never
+
+###Parental Activities
+*Do you visit friends?
+yes/no
+*Do you go out for entertainment together (movie, sports, etc)?
+yes/no
+*Do you eat out at restaurants?
+yes/no
+*Do you help each other solve problems?
+yes/no
+*Do you slap/hurt significant other?
+yes/no
+*Do you express affection/love to significant other?
+yes/no
+*Do you smoke/drink/do drugs?
+yes/no
+*Do you sign songs or nursery rhymes with child?
+yes/no
+*Do you read stories to child?
+yes/no
+*Do you tell stories to child?
+yes/no
+*Do you play inside with toys with child?
+yes/no
+*Do you tell the child you appreciate them?
+yes/no
+*Do you play outside with the child?
+yes/no
+*Do you take child to outings/special events?
+yes/no
+*Do you watch tv with child?
+yes/no
+8Do you spank the child?
+Yes/no
+*Do you eat breakfast/lunch/dinner with child?
+Days/Week
+
+###Child Performance
+*Performance in language and literacy
+Ordinal
+Far Above Avg, Above Avg, Avg, Below Avg, Far Below Avg
+*Performance in science and social studies
+Ordinal
+Far Above Avg, Above Avg, Avg, Below Avg, Far Below Avg
+*Performance in mathematical skills
+Ordinal
+Far Above Avg, Above Avg, Avg, Below Avg, Far Below Avg
+
+For this project, we need to learn data wrangling, data cleaning and data visualization. We need to learn skills to clean up the responses that are skipped or left out in the survey, and figure out a smart way to deal with the incomplete data without compromising the credibility of our findings for certain pattern. And finally, we need to come up with easy and creative ways to uncover the underlying pattern of the data, as well as to communicate our findings with the stakeholder -- parents of newborn children.
+We will conduct additional exploratory analysis on the data by using scatterplots to reveal unseen trends.  We will apply statistical models on these trends to model particularly interesting behavior.  Behaviors that exhibit intriguing behavior will be pursued further in a predictive analysis.
+We will try identifying predictive trends by fitting various types of models to our data.  We will pursue using a Bayesian model with past research to influence our prior (i.e. determine how much each parental activity weighs in the prior)1. We will also look for predictive trends by finding models that express relationships between different behaviors and academic performance outcomes. (We will follow up with Greg on strategies for pursuing this.)
+
+The major challenge for our project is that we do not know how the questionnaires and surveys used to collect data are designed. So we could be biased when deciding what survey questions to include and how much does each question weigh in the conducting the analysis. We are planning to talk to the designers of the survey and questionnaire to better understand their structure and solve this challenge. 
+	
+
+
