@@ -103,6 +103,98 @@ We will conduct additional exploratory analysis on the selected features using s
 We will try identifying predictive trends by fitting various types of models to our data.  We will pursue using a Bayesian model with past research to influence our prior (i.e. determine how much each parental activity weighs in the prior)1. We will also look for predictive trends by finding models that express relationships between different behaviors and academic performance outcomes. (We will follow up with Greg on strategies for pursuing this.)
 
 The major challenge for our project is that we do not know how the questionnaires and surveys used to collect data are designed. So we could be biased when deciding what survey questions to include and how much does each question weigh in the conducting the analysis. We are planning to talk to the designers of the survey and questionnaire to better understand their structure and solve this challenge. 
+
+## Section 3: Logistics
+|Deadline|Task|Responsible Member|
+| ------------- | ------------- |------------- |
+|Milestone 1: Develop Project Scope|
+|11/14|Develop Project Proposal|Everyone|
+||||
+||||
+||||
+||||
+
+
+
+
+
+Milestone 2: Collect Datasets
+10/25
+Reach out to Princeton Professors for data access
+Jared
+11/1
+Identify desired variables
+Everyone
+11/6
+Identify alternative datasets
+Yuxing
+11/9
+Identify past research
+Grant
+Milestone 3: Prepare Datasets
+11/15
+Compile all datasets together
+Jared
+11/20
+Create sub-dataset using only desired variables
+Grant
+Milestone 4:  Model and Analyze Data
+11/25
+Consult Greg about Bayesian models
+Everyone
+11/27
+Fit data to a model
+Everyone
+11/27
+Iterate over model design and choice
+Everyone
+Milestone 5: Develop Artifacts
+12/1
+Design poster and brochure, digital copy
+Yuxing
+12/1
+Develop a report on rmarkdown html document
+Grant
+12/3
+Present artifact to a parent and gather feedback
+Jared
+12/3
+Synthesize final results
+Everyone
+Milestone 6: Deliver Artifacts
+12/4
+Deliver presentation on findings
+Everyone
+12/8
+Deliver artifacts
+Everyone
+
+Member
+Role 
+Responsibilities
+Jared Praino
+Data Scientist; Public Outreach Director
+Accessing data, model data; interpreting data analysis; collect artifact feedback
+Yuxing Wu
+Data Scientist; Creative Director
+Find related research, model data; interpret data analysis; design artifacts
+Grant Evans
+Data Scientist; Pattern Analyst
+Cleaning and filter data; model data; Identify and finding trends or patterns
+
+Risks:
+Risks
+Mitigation Strategy
+Missing data - denoted by negative numbers in the table.
+We will exclude entries where data is missing (yields n > 3,000).
+Many questions in a single survey are repeated, but answered but a different cohort, despite being the exact same question.
+We will reach out to Princeton for clarification, or we will exclude the smaller cohort.
+Finding survey questions that relate to our research question and properly support our decision context.
+Meticulously go through our codebooks to find relevant features. This will take time but is not impossible.  
+Being proactive to save time for analysis.
+
+
+
 	
 
 
