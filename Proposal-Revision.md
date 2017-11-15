@@ -1,4 +1,4 @@
-##Section 1: Project Description#
+##Section 1: Project Description##
 
 Many parents that lead disadvantaged families around the country struggle with their children performing poorly in school1.  Early childhood education is an important factor towards building fundamental skills that develop early in life and lead to wider range of opportunities in the future.  Academic performance is a simple method for measuring the amount and type of useful skills developed by young persons.  In our study, we will predict the impact of various parental activities on child academic performance, and use our findings to inform disadvantaged families about what they can do to help their children succeed in school.
 
