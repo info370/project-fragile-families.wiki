@@ -14,11 +14,11 @@ We preferred to stick with the Fragile Families dataset because the data collect
 
 The analysis of comparing parenting behavior on child performance in school, based on the Fragile Families dataset and paired with visualizations, will become available information in the public domain. The final deliverables for this project will be digital and physical posters that we can put up, and brochures that we can hand out in hospitals, preschools, and churches.  We will provide digital copies to social organizations that work closely with disadvantaged families.
 
-What relationships exist between parental behaviors and child academic performance?
-What relationships hold/vary after using families with multiple children as a controlled variable?
-Using two child or more households to control for parental behaviors’ effects (somewhat, particularly good if twins), what relationships seem to still hold / what variation still exists in performance.
-What classifies as good or bad performance in school? 
-How do we measure the impact of certain behaviors compared to others? 
+* What relationships exist between parental behaviors and child academic performance?
+* What relationships hold/vary after using families with multiple children as a controlled variable?
+* Using two child or more households to control for parental behaviors’ effects (somewhat, particularly good if twins), what relationships seem to still hold / what variation still exists in performance.
+* What classifies as good or bad performance in school? 
+* How do we measure the impact of certain behaviors compared to others? 
 
 An example decision that could be informed is:  “Parents should play ‘peek-a-boo’ with their child between the ages zero to three, if they want their child to do better in math.”
 
