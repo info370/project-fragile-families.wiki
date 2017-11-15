@@ -1,4 +1,4 @@
-##Section 1: Project Description
+##Section 1: Project Description#
 
 Many parents that lead disadvantaged families around the country struggle with their children performing poorly in school1.  Early childhood education is an important factor towards building fundamental skills that develop early in life and lead to wider range of opportunities in the future.  Academic performance is a simple method for measuring the amount and type of useful skills developed by young persons.  In our study, we will predict the impact of various parental activities on child academic performance, and use our findings to inform disadvantaged families about what they can do to help their children succeed in school.
 
@@ -30,11 +30,11 @@ Another publication by Kristin Turney and Sara McLanahan, titled The Academic Co
 
 We will use this prior research to help make sense of our analysis, however our approach is novel in the way we are attempting to draw ties between parental activities and performance.  Prior publications and academic papers or articles have a difficult time reaching disadvantaged families.  We will be novel in our approach to reaching our target user, by using posters in hospitals, preschools schools, and churches, as well as spreading brochures to parents of newborn children.  These resources will also be available digitally online.  
 
-##Section 2: Technical Description
+##Section 2: Technical Description#
 The format of our final product will be a digital and physical poster and brochure showcasing a report of our findings. We will use data visualizations to display our reports, hopefully revealing patterns or trends describing the impact certain parental activities have on a child’s performance in school. 
 We have read over the codebook and documentations and have identified the variables in the dataset that we will be analyzing.  We will split these into three categories:  family traits, parent activities, and child performance.
 Features in dataset:
-###Family Characteristics
+###Family Characteristics#
 *Are the parents married at birth?
 yes/no
 *Will the baby live with the mother?
@@ -47,7 +47,7 @@ yes/no?
 Parent relationship
 steady, on/off, friend, hardly, never
 
-###Parental Activities
+###Parental Activities#
 *Do you visit friends?
 yes/no
 *Do you go out for entertainment together (movie, sports, etc)?
@@ -83,7 +83,7 @@ Yes/no
 *Do you eat breakfast/lunch/dinner with child?
 Days/Week
 
-###Child Performance
+###Child Performance#
 *Performance in language and literacy
 Ordinal
 Far Above Avg, Above Avg, Avg, Below Avg, Far Below Avg
