@@ -38,15 +38,15 @@ We have read over the codebook and documentations and have identified the variab
 
 Features in dataset:
 ### Family Characteristics
-*Are the parents married at birth?
+* Are the parents married at birth?
 yes/no
-*Will the baby live with the mother?
+* Will the baby live with the mother?
 yes/no
-*Will the baby live with the father?
+* Will the baby live with the father?
 yes/no
-*Are the parents married?
+* Are the parents married?
 yes/no?
-*Living together?
+* Living together?
 Parent relationship
 steady, on/off, friend, hardly, never
 
