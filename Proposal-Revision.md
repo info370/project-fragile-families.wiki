@@ -47,7 +47,7 @@ yes/no
 * Are the parents married?
 yes/no?
 * Living together?
-Parent relationship
+** Parent relationship
 steady, on/off, friend, hardly, never
 
 ### Parental Activities
@@ -81,21 +81,21 @@ yes/no
 yes/no
 * Do you watch tv with child?
 yes/no
-8Do you spank the child?
+* Do you spank the child?
 Yes/no
 * Do you eat breakfast/lunch/dinner with child?
 Days/Week
 
 ### Child Performance
 * Performance in language and literacy
-Ordinal
-Far Above Avg, Above Avg, Avg, Below Avg, Far Below Avg
+** Ordinal
+** Far Above Avg, Above Avg, Avg, Below Avg, Far Below Avg
 * Performance in science and social studies
-Ordinal
-Far Above Avg, Above Avg, Avg, Below Avg, Far Below Avg
+** Ordinal
+** Far Above Avg, Above Avg, Avg, Below Avg, Far Below Avg
 * Performance in mathematical skills
-Ordinal
-Far Above Avg, Above Avg, Avg, Below Avg, Far Below Avg
+** Ordinal
+** Far Above Avg, Above Avg, Avg, Below Avg, Far Below Avg
 
 For this project, we need to learn data wrangling, data cleaning and data visualization. We need to learn skills to clean up the responses that are skipped or left out in the survey, and figure out a smart way to deal with the incomplete data without compromising the credibility of our findings for certain pattern. And finally, we need to come up with easy and creative ways to uncover the underlying pattern of the data, as well as to communicate our findings with the stakeholder -- parents of newborn children.
 
@@ -144,7 +144,7 @@ The major challenge for our project is that we do not know how the questionnaire
 | ------------- | ------------- |
 |Missing data - denoted by negative numbers in the table.|We will exclude entries where data is missing (yields n > 3,000).|
 |Many questions in a single survey are repeated, but answered but a different cohort, despite being the exact same question.|We will reach out to Princeton for clarification, or we will exclude the smaller cohort.|
-|Finding survey questions that relate to our research question and properly support our decision context.|Meticulously go through our codebooks to find relevant features. This will take time but is not impossible.| |Being proactive to save time for analysis.|
+|Finding survey questions that relate to our research question and properly support our decision context.|Meticulously go through our codebooks to find relevant features. This will take time but is not impossible. Being proactive to save time for analysis.|
 
 
 
