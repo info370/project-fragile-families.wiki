@@ -12,14 +12,14 @@ Another dataset relating our research topic is the The Early Childhood Longitudi
 
 We preferred to stick with the Fragile Families dataset because the data collection was much more consistent than the ECLS study.  Data from the ECLS study combined three studies, that were conducted slightly different from other studies (i.e. timespan).  There was also poor documentation for this dataset.  Two reasons for preferring the Fragile Families dataset is because the sample set is much larger, and the documentation is very thorough.  The Fragile Families dataset also focuses on disadvantaged families across the same 15 years, and includes rich data.
 
-The analysis of comparing parenting behavior on child performance in school, based on the Fragile Families dataset and paired with visualizations, will become available information in the public domain. The final deliverables for this project will be digital and physical posters that we can put up, and brochures that we can hand out in hospitals, preschools, and churches.  We will provide digital copies to social organizations that work closely with disadvantaged families.
+The analysis of comparing parental activities on child performance in school, based on the Fragile Families dataset and paired with visualizations, will become available information in the public domain. The final deliverables for this project will be digital and physical posters that we can put up, and brochures that we can hand out in hospitals, preschools, and churches.  We will provide digital copies to social organizations that work closely with disadvantaged families.
 
 Questions we will answer towards to goal:
-* What relationships exist between parental behaviors and child academic performance?
+* What relationships exist between parental activities and child academic performance?
 * What relationships hold/vary after using families with multiple children as a controlled variable?
-* Using two child or more households to control for parental behaviors’ effects (somewhat, particularly good if twins), what relationships seem to still hold / what variation still exists in performance.
+* Using two child or more households to control for parental activities effects (somewhat, particularly good if twins), what relationships seem to still hold / what variation still exists in performance.
 * What classifies as good or bad performance in school? 
-* How do we measure the impact of certain behaviors compared to others? 
+* How do we measure the impact of certain activities compared to others? 
 
 An example decision that could be informed is:  “Playing ‘peek-a-boo’ with your child between the ages zero to three may be helpful for them to do better in math.”
 
@@ -99,9 +99,9 @@ Days/Week
 
 For this project, we need to learn data wrangling, data cleaning and data visualization. We need to learn skills to clean up the responses that are skipped or left out in the survey, and figure out a smart way to deal with the incomplete data without compromising the credibility of our findings for certain pattern. And finally, we need to come up with easy and creative ways to uncover the underlying pattern of the data, as well as to communicate our findings with the stakeholder -- parents of newborn children.
 
-We will conduct additional exploratory analysis on the selected features using scatterplots to reveal unseen trends.  We will apply statistical models on these trends to model particularly interesting behavior.  Behaviors that exhibit intriguing behavior will be pursued further in a predictive analysis.
+We will conduct additional exploratory analysis on the selected features using scatterplots to reveal unseen trends.  We will apply statistical models on these trends to model particularly interesting activities.  Features that exhibit intriguing behavior will be pursued further in a predictive analysis.
 
-We will try identifying predictive trends by fitting various types of models to our data.  We will pursue using a Bayesian model with past research to influence our prior (i.e. determine how much each parental activity weighs in the prior)1. We will also look for predictive trends by finding models that express relationships between different behaviors and academic performance outcomes. (We will follow up with Greg on strategies for pursuing this.)
+We will try identifying predictive trends by fitting various types of models to our data.  We will pursue using a Bayesian model with past research to influence our prior (i.e. determine how much each parental activity weighs in the prior)1. We will also look for predictive trends by finding models that express relationships between different parental activities and academic performance outcomes. (We will follow up with Greg on strategies for pursuing this.)
 
 The major challenge for our project is that we do not know how the questionnaires and surveys used to collect data are designed. So we could be biased when deciding what survey questions to include and how much does each question weigh in the conducting the analysis. We are planning to talk to the designers of the survey and questionnaire to better understand their structure and solve this challenge. 
 
