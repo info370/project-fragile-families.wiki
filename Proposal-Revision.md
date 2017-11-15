@@ -144,8 +144,7 @@ The major challenge for our project is that we do not know how the questionnaire
 | ------------- | ------------- |
 |Missing data - denoted by negative numbers in the table.|We will exclude entries where data is missing (yields n > 3,000).|
 |Many questions in a single survey are repeated, but answered but a different cohort, despite being the exact same question.|We will reach out to Princeton for clarification, or we will exclude the smaller cohort.|
-|Finding survey questions that relate to our research question and properly support our decision context.|Meticulously go through our codebooks to find relevant features. This will take time but is not impossible.
-Being proactive to save time for analysis.|
+|Finding survey questions that relate to our research question and properly support our decision context.|Meticulously go through our codebooks to find relevant features. This will take time but is not impossible.| |Being proactive to save time for analysis.|
 
 
 
