@@ -32,7 +32,9 @@ We will use this prior research to help make sense of our analysis, however our 
 
 ## Section 2: Technical Description
 The format of our final product will be a digital and physical poster and brochure showcasing a report of our findings. We will use data visualizations to display our reports, hopefully revealing patterns or trends describing the impact certain parental activities have on a child’s performance in school. 
+
 We have read over the codebook and documentations and have identified the variables in the dataset that we will be analyzing.  We will split these into three categories:  family traits, parent activities, and child performance.
+
 Features in dataset:
 ### Family Characteristics
 *Are the parents married at birth?
@@ -95,7 +97,9 @@ Ordinal
 Far Above Avg, Above Avg, Avg, Below Avg, Far Below Avg
 
 For this project, we need to learn data wrangling, data cleaning and data visualization. We need to learn skills to clean up the responses that are skipped or left out in the survey, and figure out a smart way to deal with the incomplete data without compromising the credibility of our findings for certain pattern. And finally, we need to come up with easy and creative ways to uncover the underlying pattern of the data, as well as to communicate our findings with the stakeholder -- parents of newborn children.
-We will conduct additional exploratory analysis on the data by using scatterplots to reveal unseen trends.  We will apply statistical models on these trends to model particularly interesting behavior.  Behaviors that exhibit intriguing behavior will be pursued further in a predictive analysis.
+
+We will conduct additional exploratory analysis on the selected features using scatterplots to reveal unseen trends.  We will apply statistical models on these trends to model particularly interesting behavior.  Behaviors that exhibit intriguing behavior will be pursued further in a predictive analysis.
+
 We will try identifying predictive trends by fitting various types of models to our data.  We will pursue using a Bayesian model with past research to influence our prior (i.e. determine how much each parental activity weighs in the prior)1. We will also look for predictive trends by finding models that express relationships between different behaviors and academic performance outcomes. (We will follow up with Greg on strategies for pursuing this.)
 
 The major challenge for our project is that we do not know how the questionnaires and surveys used to collect data are designed. So we could be biased when deciding what survey questions to include and how much does each question weigh in the conducting the analysis. We are planning to talk to the designers of the survey and questionnaire to better understand their structure and solve this challenge. 
