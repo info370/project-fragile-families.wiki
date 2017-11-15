@@ -48,56 +48,54 @@ Parent relationship
 steady, on/off, friend, hardly, never
 
 ### Parental Activities
-*Do you visit friends?
+* Do you visit friends?
 yes/no
-*Do you go out for entertainment together (movie, sports, etc)?
+* Do you go out for entertainment together (movie, sports, etc)?
 yes/no
-*Do you eat out at restaurants?
+* Do you eat out at restaurants?
 yes/no
-*Do you help each other solve problems?
+* Do you help each other solve problems?
 yes/no
-*Do you slap/hurt significant other?
+* Do you slap/hurt significant other?
 yes/no
-*Do you express affection/love to significant other?
+* Do you express affection/love to significant other?
 yes/no
-*Do you smoke/drink/do drugs?
+* Do you smoke/drink/do drugs?
 yes/no
-*Do you sign songs or nursery rhymes with child?
+* Do you sign songs or nursery rhymes with child?
 yes/no
-*Do you read stories to child?
+* Do you read stories to child?
 yes/no
-*Do you tell stories to child?
+* Do you tell stories to child?
 yes/no
-*Do you play inside with toys with child?
+* Do you play inside with toys with child?
 yes/no
-*Do you tell the child you appreciate them?
+* Do you tell the child you appreciate them?
 yes/no
-*Do you play outside with the child?
+* Do you play outside with the child?
 yes/no
-*Do you take child to outings/special events?
+* Do you take child to outings/special events?
 yes/no
-*Do you watch tv with child?
+* Do you watch tv with child?
 yes/no
 8Do you spank the child?
 Yes/no
-*Do you eat breakfast/lunch/dinner with child?
+* Do you eat breakfast/lunch/dinner with child?
 Days/Week
 
 ### Child Performance
-*Performance in language and literacy
+* Performance in language and literacy
 Ordinal
 Far Above Avg, Above Avg, Avg, Below Avg, Far Below Avg
-*Performance in science and social studies
+* Performance in science and social studies
 Ordinal
 Far Above Avg, Above Avg, Avg, Below Avg, Far Below Avg
-*Performance in mathematical skills
+* Performance in mathematical skills
 Ordinal
 Far Above Avg, Above Avg, Avg, Below Avg, Far Below Avg
 
 For this project, we need to learn data wrangling, data cleaning and data visualization. We need to learn skills to clean up the responses that are skipped or left out in the survey, and figure out a smart way to deal with the incomplete data without compromising the credibility of our findings for certain pattern. And finally, we need to come up with easy and creative ways to uncover the underlying pattern of the data, as well as to communicate our findings with the stakeholder -- parents of newborn children.
-
-We will conduct additional exploratory analysis on the selected features using scatterplots to reveal unseen trends.  We will apply statistical models on these trends to model particularly interesting behavior.  Behaviors that exhibit intriguing behavior will be pursued further in a predictive analysis.
-
+We will conduct additional exploratory analysis on the data by using scatterplots to reveal unseen trends.  We will apply statistical models on these trends to model particularly interesting behavior.  Behaviors that exhibit intriguing behavior will be pursued further in a predictive analysis.
 We will try identifying predictive trends by fitting various types of models to our data.  We will pursue using a Bayesian model with past research to influence our prior (i.e. determine how much each parental activity weighs in the prior)1. We will also look for predictive trends by finding models that express relationships between different behaviors and academic performance outcomes. (We will follow up with Greg on strategies for pursuing this.)
 
 The major challenge for our project is that we do not know how the questionnaires and surveys used to collect data are designed. So we could be biased when deciding what survey questions to include and how much does each question weigh in the conducting the analysis. We are planning to talk to the designers of the survey and questionnaire to better understand their structure and solve this challenge. 
