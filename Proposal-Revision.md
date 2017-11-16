@@ -1,3 +1,6 @@
+Google Doc:
+https://docs.google.com/a/uw.edu/document/d/1KMNU9D5xuFw9ZpevSZLBjqnqnxnCrKYcfjDnkOL3r1M/edit?usp=sharing
+
 ## Section 1: Project Description
 
 Many parents that lead disadvantaged families around the country struggle with their children performing poorly in school1.  Early childhood education is an important factor towards building fundamental skills that develop early in life and lead to wider range of opportunities in the future.  Academic performance is a simple method for measuring the amount and type of useful skills developed by young persons.  In our study, we will predict the impact of various parental activities on child academic performance, and use our findings to inform disadvantaged families about what they can do to help their children succeed in school.
@@ -146,8 +149,12 @@ The major challenge for our project is that we do not know how the questionnaire
 |Many questions in a single survey are repeated, but answered but a different cohort, despite being the exact same question.|We will reach out to Princeton for clarification, or we will exclude the smaller cohort.|
 |Finding survey questions that relate to our research question and properly support our decision context.|Meticulously go through our codebooks to find relevant features. This will take time but is not impossible. Being proactive to save time for analysis.|
 
-
+References:
+1. Isaacs, Julia B. “Starting School at a Disadvantage: The School Readiness of Poor Children .” Center of Children and Families at Brookings, Mar. 2012, pp. 1–22., www.brookings.edu/wp-content/uploads/2016/06/0319_school_disadvantage_isaacs.pdf
 
-	
-
+2. Khajehpour, Milad, and Sayid Dabbagh Ghazvini. “The Role of Parental Involvement Affect in Children's Academic Performance.” Procedia, Elsevier, 10 June 2011, www.sciencedirect.com/science/article/pii/S1877042811004423.
+
+3. Karberg, Elizabeth, and Natasha Cabrera. “Family Change and Co-Parenting in Resident Couples and Children's Behavioral Problems.” Taylor & Francis, Informa UK Limited, 30 Aug. 2017, www.tandfonline.com/doi/abs/10.1080/13229400.2017.1367714.
+
+4. Turney, Kristin, and Sara McLanahan. “The Academic Consequences of Early Childhood Problem Behaviors ☆.” Social Science Research, vol. 54, Nov. 2015, pp. 131–145., www.sciencedirect.com/science/article/pii/S0049089X15001349.
 
