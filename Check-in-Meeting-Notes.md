@@ -1,5 +1,7 @@
 M6. Meetings Notes
-
+* Clarifications made in meeting
+* Project scope
+* Expectations of project deliverables
 
 Stick with one year to find patterns more easily.
 Maybe year five, look for direct correlations
