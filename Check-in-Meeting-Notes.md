@@ -6,7 +6,6 @@ Maybe year five, look for direct correlations
 
 Be careful of the language we use when making our presentation
 - We CANNOT say that there are direct relations => we are only allowed to make suggestions
-- 
 
 Longitudinal studies aren't something covered in this class, beyond the scope of the project;  more risk, low expectations
 => perhaps focusing on a single year is the wise option
