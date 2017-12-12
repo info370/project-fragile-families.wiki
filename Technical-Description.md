@@ -31,4 +31,40 @@ In the first wave, the top fifty-six most likely variables for influencing child
 * Days/week: does father put child to bed? (year1)
 * Days/week: does father take child to visit relatives? (year1)
 
-[Project Presentation](images/feature selection.png "Project Presentation PDF")
+[[https://github.com/info370/project-fragile-families/master/images/featureselection.png|alt=featureselection]]
+
+However, after modeling these features, we were unable to find correlation between specific activity frequencies and child performance in school. 
+
+In a second attempt, a decision was made to do cross validation feature selection over every parental involvement related question, including six hundred features.  This output a single variable which was unable reveal a correlation.
+
+* Days/week: play inside with toys such as blocks or legos with child? (year5)
+
+## _Cleaning & Analysis Pt. 2_
+
+In the second wave a different approach was needed provide our audience with an answer.  One pattern that was recognized was that all of the top features used in feature selection followed the same format:  days per week.  With this insight the context of the decision to inform parents shifted:  How does the amount of parental involvement in the child’s life impact their success in school?  The new hypothesis was as follows:  The more involved a parent is in the child’s life, the higher score they will receive in school.  In this example, score is the combined numerical value of each fourth grade school subject.
+
+The strategy for answering this question was to take each potential feature and determine whether a parent committed to this activity more than most other respondents.  If a parent committed to an activity they received a tally in a computed column for their family.  To answer whether they committed more than other parents, an average mean was calculated for each feature and parents who surpassed the average mean received an activity tally.
+
+Cleaning the data began with sifting through each parental codebook for questions that followed the days per week format.  This process provided 126 possible features.  Data pertaining to fourth grade academic performance and family status (married or divorced) were also subset with activity features.  Data cleaning techniques involved filtering fourth grade academic performance data for missing values, altering negative values for specific activity involvement to NA values, and omitting NA values from the dataset for calculating and deriving total parental activity involvement.  Finally, ordinal data describing performance in school were converted to numeric values, between values one to five.
+
+Analysis of the new computed column went through three iterations:  boxplots, violin plot, and simple linear regression.  Boxplots comparing individual subject performance and total schooling performance, derived from adding math, science, and reading scores, revealed two patterns:  1) there in a normal distribution for combined subject school performance centered at ‘doing average in school’, and 2) each score for child performance in school had a normal distribution centered around one hundred twenty-six activities.  This suggests that the number of activities has no bearing on how well a child performs in school.  The next iteration, violin plot, revealed that the distribution for each score had a relatively normal skew, and failed to reveal new information.
+
+#### BOXPLOT AND VIOLIN PLOT
+
+The third iteration involved applying a simple linear regression model of 2214 observations to the model, which showed minuscule correlation of approximately r = 0.03.  This confirms that the number of activities doesn’t impact grade performance.  However, when color coding families based on marital status, a new pattern emerged.  Children of married families consistently performed better than children of divorced or unmarried families.
+
+#### REGRESSION PLOT
+
+### _Additional Methods_
+To further expand on the finding of children of married families performing consistently better than unmarried families, a Chi-square test was conducted to test the relevance.  521 Married families had above average children, and 166 married families had below average children.  For unmarried families, 410 parents had above average children, and 270 had below average children.  The test revealed a p-value = 1.016e-09 and X-squared = 37.294, confirming that children of married families perform better in school.  The large X-squared and low p-value reject the null hypothesis of no correlation between married status and performance in school.
+
+## Limitations
+This study was met with a few significant limitations that drastically altered the quality of our analysis.  First, due to the design of the study, most observations were missing, and filtering for these missing values reduced our sample size from nearly five thousand to as low as six hundred.  Second, the large volume of data provided forced us to select potentially impactful features instead of considering all features, which may contribute to selection bias.  Third, access to year fifteen data has not been released, limiting the scope of the study.
+
+## Next Steps
+The next step for this study is to inform parents that if their goal is to help their child perform better in school, a focus on building and strengthening relationships with a significant other is a better strategy than focusing on what activities to do with the child.  
+
+To expand on this study, the next steps would be to track the change in activities through each year to see how change in behavior impacts a child’s performance.  Another expansion on this study would be to find the top activities, opposed to the number of activities, within each child total score bin.
+
+## Conclusion
+The final conclusion of this study is that the number and frequency of activities that you do with your child will not lead to a direct influence on improving school performance, but rather that the health of your relationship with a significant other is a more beneficial for the child.
