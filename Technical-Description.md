@@ -31,7 +31,7 @@ In the first wave, the top fifty-six most likely variables for influencing child
 * Days/week: does father put child to bed? (year1)
 * Days/week: does father take child to visit relatives? (year1)
 
-[[https://github.com/info370/project-fragile-families/master/images/featureselection.png|alt=featureselection]]
+[[https://github.com/info370/project-fragile-families/blob/master/images/featureselection.png|alt=featureselection]]
 
 However, after modeling these features, we were unable to find correlation between specific activity frequencies and child performance in school. 
 
@@ -49,11 +49,15 @@ Cleaning the data began with sifting through each parental codebook for question
 
 Analysis of the new computed column went through three iterations:  boxplots, violin plot, and simple linear regression.  Boxplots comparing individual subject performance and total schooling performance, derived from adding math, science, and reading scores, revealed two patterns:  1) there in a normal distribution for combined subject school performance centered at ‘doing average in school’, and 2) each score for child performance in school had a normal distribution centered around one hundred twenty-six activities.  This suggests that the number of activities has no bearing on how well a child performs in school.  The next iteration, violin plot, revealed that the distribution for each score had a relatively normal skew, and failed to reveal new information.
 
-#### BOXPLOT AND VIOLIN PLOT
+[[https://github.com/info370/project-fragile-families/blob/master/images/boxplot.png|alt=boxplot]]
+
+[[https://github.com/info370/project-fragile-families/blob/master/images/violinplot.png|alt=violinplot]]
 
 The third iteration involved applying a simple linear regression model of 2214 observations to the model, which showed minuscule correlation of approximately r = 0.03.  This confirms that the number of activities doesn’t impact grade performance.  However, when color coding families based on marital status, a new pattern emerged.  Children of married families consistently performed better than children of divorced or unmarried families.
 
-#### REGRESSION PLOT
+[[https://github.com/info370/project-fragile-families/blob/master/images/Year5ReadingUpdate.PNG|alt=yearfivereading]]
+
+[[https://github.com/info370/project-fragile-families/blob/master/images/Yea9TotalUpdate.PNG|alt=yearninetotal]]
 
 ### _Additional Methods_
 To further expand on the finding of children of married families performing consistently better than unmarried families, a Chi-square test was conducted to test the relevance.  521 Married families had above average children, and 166 married families had below average children.  For unmarried families, 410 parents had above average children, and 270 had below average children.  The test revealed a p-value = 1.016e-09 and X-squared = 37.294, confirming that children of married families perform better in school.  The large X-squared and low p-value reject the null hypothesis of no correlation between married status and performance in school.
