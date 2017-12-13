@@ -1,1 +1,1 @@
-https://github.com/info370/project-fragile-families/blob/master/images/poster.png
+[[https://github.com/info370/project-fragile-families/blob/master/images/poster.png|alt=artifact]]
