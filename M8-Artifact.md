@@ -1,1 +1,1 @@
-pic
+https://github.com/info370/project-fragile-families/blob/master/images/poster.png
