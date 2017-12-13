@@ -62,13 +62,13 @@ The third iteration involved applying a simple linear regression model of 2214 o
 ### _Additional Methods_
 To further expand on the finding of children of married families performing consistently better than unmarried families, a Chi-square test was conducted to test the relevance.  521 Married families had above average children, and 166 married families had below average children.  For unmarried families, 410 parents had above average children, and 270 had below average children.  The test revealed a p-value = 1.016e-09 and X-squared = 37.294, confirming that children of married families perform better in school.  The large X-squared and low p-value reject the null hypothesis of no correlation between married status and performance in school.
 
-## Limitations
+# Limitations
 This study was met with a few significant limitations that drastically altered the quality of our analysis.  First, due to the design of the study, most observations were missing, and filtering for these missing values reduced our sample size from nearly five thousand to as low as six hundred.  Second, the large volume of data provided forced us to select potentially impactful features instead of considering all features, which may contribute to selection bias.  Third, access to year fifteen data has not been released, limiting the scope of the study.
 
-## Next Steps
+# Next Steps
 The next step for this study is to inform parents that if their goal is to help their child perform better in school, a focus on building and strengthening relationships with a significant other is a better strategy than focusing on what activities to do with the child.  
 
 To expand on this study, the next steps would be to track the change in activities through each year to see how change in behavior impacts a child’s performance.  Another expansion on this study would be to find the top activities, opposed to the number of activities, within each child total score bin.
 
-## Conclusion
+# Conclusion
 The final conclusion of this study is that the number and frequency of activities that you do with your child will not lead to a direct influence on improving school performance, but rather that the health of your relationship with a significant other is a more beneficial for the child.
