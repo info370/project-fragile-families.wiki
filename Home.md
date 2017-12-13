@@ -8,4 +8,4 @@ Milestones:
 4. [Proposal Review Process](https://github.com/info370/project-fragile-families/wiki/M4.-Proposal-Review-Process)
 5. [Proposal Revision](https://github.com/info370/project-fragile-families/wiki/M5.-Proposal-Revision)
 6. [Check In Meeting Notes](https://github.com/info370/project-fragile-families/wiki/M6.-Check-in-Meeting-Notes)
-
+8. [Artifact](https://github.com/info370/project-fragile-families/wiki/M8-Artifact)
